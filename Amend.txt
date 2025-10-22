@@ -1,2 +1,4 @@
 git amend command is important in DevOps
+and this is loging file
+having new line
 
